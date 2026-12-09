@@ -1,126 +1,97 @@
-<!-- Início da imagem de cabeçalho gerada pelo Capsule Render -->
-<a href="https://github.com/GahSouzaDev?tab=repositories"><img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=9B30FF&height=120&section=header"/></a>
-
-<!-- Animação de texto digitado -->
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=9B30FF&size=35&center=true&vCenter=true&width=1000&lines=OLÁ,+MEU+NOME+É+Emerson+Gabriel+Souza;Eu+sou+Desenvolvedor+Full+Stack;Estou+estudando+Engenharia+de+Software;Seja+Bem-vindo!+:%29;HELLO,+MY+NAME+is+Emerson+Gabriel+Souza;I'm+a+Full+Stack+Developer;I'm+studying+Software+Engineering;Be+Welcome!+:%29)](https://gahsouza.com.br/)
-
-<!-- Sobre -->
 <div align="center">
-Desenvolvedor e entusiasta em robótica com uma jornada que começou na infância. Tive meu primeiro contato com Arduino ainda no ensino fundamental, o que despertou minha paixão por robótica e tecnologia. Autodidata desde cedo, fui me aperfeiçoando e me destaquei em equipes de robótica no ensino médio. Fiz um curso técnico de Eletrotécnica, aprofundando meus conhecimentos em hardware, e atualmente estou cursando Engenharia de Software. Trabalho como desenvolvedor fullstack em uma empresa focada em robótica educacional, onde ajudo a tornar a tecnologia acessível para crianças. Com o uso de materiais recicláveis, procuro desmistificar a robótica, quebrando barreiras e promovendo a sustentabilidade desde a base.
+
+<a href="https://gahsouza.com.br"><img src="assets/banner.png" alt="Gah Souza: faço jogos, sistemas e robôs" width="100%"></a>
+
+**Estudante de Engenharia de Software e desenvolvedor full stack.**
+Cuido do projeto inteiro: tela, servidor, banco de dados, publicação e, quando precisa, a solda.
+
+[**Meu site**](https://gahsouza.com.br) &nbsp;|&nbsp; [**Jogar o LastLine**](https://lastline.app.br/jogar) &nbsp;|&nbsp; [**Montar meu PC**](https://montacerto.app.br/montar) &nbsp;|&nbsp; [**Baixar programas**](https://gahsouza.com.br/#baixar) &nbsp;|&nbsp; [**YouTube**](https://www.youtube.com/@GahSouzaDev)
+
 </div>
 
-<!-- Seção de habilidades principais com badges visuais -->
-## ✨ Habilidades Técnicas:
-<div align="center">
-<a href="https://github.com/GahSouzaDev?tab=repositories"><img src="https://img.shields.io/badge/-JavaScript-9B30FF?style=for-the-badge&logo=javascript&labelColor=9B30FF&textColor=0D1117)" alt="JavaScript" /></a>&nbsp;
-<a href="https://github.com/GahSouzaDev?tab=repositories"><img src="https://img.shields.io/badge/-HTML-9B30FF?style=for-the-badge&logo=html5&labelColor=9B30FF&textColor=0D1117)" alt="HTML" /></a>&nbsp;
-<a href="https://github.com/GahSouzaDev?tab=repositories"><img src="https://img.shields.io/badge/-CSS-9B30FF?style=for-the-badge&logo=css3&labelColor=9B30FF&textColor=0D1117)" alt="CSS" /></a>&nbsp;
-<a href="https://github.com/GahSouzaDev?tab=repositories"><img src="https://img.shields.io/badge/-PHP-9B30FF?style=for-the-badge&logo=php&labelColor=9B30FF&textColor=0D1117)" alt="PHP" /></a>&nbsp;
-<a href="https://github.com/GahSouzaDev?tab=repositories"><img src="https://img.shields.io/badge/-Python-9B30FF?style=for-the-badge&logo=python&labelColor=9B30FF&textColor=0D1117)" alt="Python" /></a>&nbsp;
-<a href="https://github.com/GahSouzaDev/Projetos-Robotica-Arduino-ESP-32"><img src="https://img.shields.io/badge/-C++-9B30FF?style=for-the-badge&logo=c%2B%2B&labelColor=9B30FF&textColor=0D1117)" alt="C++" /></a>&nbsp;
-<a href="https://github.com/GahSouzaDev?tab=repositories"><img src="https://img.shields.io/badge/-C-9B30FF?style=for-the-badge&logo=c&labelColor=9B30FF&textColor=0D1117)" alt="C" /></a>&nbsp;
-<a href="https://github.com/GahSouzaDev?tab=repositories"><img src="https://img.shields.io/badge/-GitHub-9B30FF?style=for-the-badge&logo=github&labelColor=9B30FF&textColor=0D1117)" alt="GitHub" /></a>&nbsp;
-<a href="https://github.com/GahSouzaDev?tab=repositories"><img src="https://img.shields.io/badge/-Node.js-9B30FF?style=for-the-badge&logo=node.js&labelColor=9B30FF&textColor=0D1117)" alt="Node.js" /></a>&nbsp;
-</div>
-<hr style="border: none; height: 10px; background-color: #9B30FF;"/>
+## Em produção
 
-<!-- Seção destacando os principais projetos -->
-## 🌟 Projetos em Destaque
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://lastline.app.br"><img src="assets/lastline-capa.webp" alt="Tela inicial do LastLine" width="100%"></a>
+<h3>LastLine</h3>
+Jogo de tiro multiplayer que abre direto no navegador, de graça. Battle Royale, modo tático com bomba, zumbis, dinossauros e campanha. São 30 mapas, mais de 130 armas e ranking.
+<br><br>
+<b>Three.js, Node, WebSocket e SQLite.</b> Movimento e combate são conferidos no servidor.
+<br><br>
+<a href="https://lastline.app.br/jogar">Jogar agora</a> &nbsp;|&nbsp; <a href="https://lastline.app.br">Ver o site</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://montacerto.app.br"><img src="assets/montacerto-capa.webp" alt="Tela inicial do MontaCerto" width="100%"></a>
+<h3>MontaCerto</h3>
+Você responde 6 perguntas e recebe o PC ou notebook certo para o seu uso e o seu bolso, com peças compatíveis e o motivo de cada escolha. Grátis e sem cadastro.
+<br><br>
+<b>Node sem dependências</b>, com comparador, painel administrativo, métricas e instalação como aplicativo.
+<br><br>
+<a href="https://montacerto.app.br/montar">Montar meu PC</a> &nbsp;|&nbsp; <a href="https://montacerto.app.br">Ver o site</a>
+</td>
+</tr>
+</table>
 
-### 1. [AxMirrors - E-commerce de Espelhos Iluminados](https://axmirrors.com.br/)
-Site profissional de e-commerce desenvolvido para a AxMirrors, especializada em espelhos iluminados artesanais. O projeto inclui catálogo de produtos, processo de fabricação, depoimentos e sistema de orçamento.
+## Jogos para jogar agora
 
-**Tecnologias:** HTML5, CSS3, JavaScript, PHP, Design Responsivo  
-**Recursos:** 
-- Catálogo de produtos organizado por categorias
-- Sistema de solicitação de orçamentos
-- Galeria de processo de fabricação
-- Seção de depoimentos de clientes
-- Design moderno e totalmente responsivo
+Todos abrem no navegador, sem instalar.
 
-<div align="center">
-  <a href="https://axmirrors.com.br/" target="_blank">
-    <img src="axmirrors.png" alt="AxMirrors Website" style="height: 300px; border: 2px solid #9B30FF; border-radius: 10px;"/>
-  </a>
-</div>
-<hr style="border: none; height: 5px; background-color: #9B30FF;"/>
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://gahsouzadev.github.io/Batalha-Aerea/"><img src="assets/batalha-aerea.webp" alt="Batalha Aérea" width="100%"></a><br><b>Batalha Aérea</b><br>Combate de aviões multiplayer.</td>
+<td width="33%" valign="top"><a href="https://gahsouzadev.github.io/UMBRA/"><img src="assets/umbra.webp" alt="Umbra" width="100%"></a><br><b>Umbra: A Guerra dos Espíritos</b><br>Jogo 2D com história e 21 personagens.</td>
+<td width="33%" valign="top"><a href="https://gahsouzadev.github.io/ACELERA/"><img src="assets/acelera.webp" alt="Acelera" width="100%"></a><br><b>Acelera</b><br>Corrida de traçado perfeito, ligada direto com um amigo.</td>
+</tr>
+<tr>
+<td valign="top"><a href="https://gahsouzadev.github.io/SIMULADOR-DE-VOO/"><img src="assets/voo.webp" alt="Simulador de voo" width="100%"></a><br><b>Simulador de voo</b><br>Voo em 3D com missões.</td>
+<td valign="top"><a href="https://gahsouzadev.github.io/OCEAN-SIMULATIOR/"><img src="assets/oceano.webp" alt="Maré de Peruíbe" width="100%"></a><br><b>Maré de Peruíbe</b><br>Simulador de navegação no mar.</td>
+<td valign="top"><a href="https://gahsouzadev.github.io/ARRASTA/"><img src="assets/arrasta.webp" alt="Quebra-cabeça com as mãos" width="100%"></a><br><b>Quebra-cabeça com as mãos</b><br>A câmera lê o movimento da sua mão.</td>
+</tr>
+</table>
 
-### 2. [Umbra: Guerra dos Espíritos - Jogo Épico](https://gahsouzadev.github.io/UMBRA/)
-Jogo épico 2D com três modos de jogo emocionantes e 21 personagens únicos. Embarque em uma jornada através dos quatro reinos espirituais, onde suas decisões moldarão o destino de um mundo à beira do caos.
+## Programas e ferramentas
 
-**Tecnologias:** JavaScript, HTML5 Canvas, CSS3, Design de Jogos  
-**Recursos:** 
-- Modo História com 4 capítulos emocionantes
-- Modo Batalha estilo Mortal Kombat
-- Multiplayer em tempo real via WebSocket
-- 21 personagens únicos com habilidades especiais
-- Design visual impressionante e imersivo
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://github.com/GahSouzaDev/LeveRec"><img src="assets/leverec.webp" alt="LeveRec" width="100%"></a><br><b>LeveRec</b><br>Gravador de tela leve para gameplays, em um único arquivo HTML. <a href="https://gahsouza.com.br/#baixar">Baixar</a></td>
+<td width="33%" valign="top"><a href="https://gahsouzadev.github.io/Libras-Mao-Certa/"><img src="assets/libras.webp" alt="Libras Mão Certa" width="100%"></a><br><b>Libras Mão Certa</b><br>Treino do alfabeto em Libras com a câmera conferindo o sinal.</td>
+<td width="33%" valign="top"><a href="https://gahsouzadev.github.io/TERMINAL-B3/"><img src="assets/terminal-b3.webp" alt="Terminal B3" width="100%"></a><br><b>Terminal B3</b><br>Cotações e indicadores de ações brasileiras.</td>
+</tr>
+</table>
 
-<div align="center">
-  <a href="https://gahsouzadev.github.io/UMBRA/" target="_blank">
-    <img src="umbra.png" alt="Umbra Game" style="height: 300px; border: 2px solid #9B30FF; border-radius: 10px;"/>
-  </a>
-</div>
-<hr style="border: none; height: 5px; background-color: #9B30FF;"/>
+Mais: [Sol & Maré](https://gahsouzadev.github.io/Sol-Mar-/), [OrganizeDay](https://gahsouzadev.github.io/OrganizeDay/), [Detector de objetos com YOLO](https://gahsouzadev.github.io/DETECTOR-IA/), [Mini IA treinável](https://gahsouzadev.github.io/IA-WEB/), [Realidade aumentada com as mãos](https://gahsouzadev.github.io/Objetos-3D-Realidade-Aumentada/) e [Asthor Barden Jogos](https://asthor-barden.github.io/AsthorBardenJogos/). A lista completa está no [meu site](https://gahsouza.com.br/#programas).
 
-### 3. [OrganizeDay - Aplicativo de Produtividade](https://gahsouzadev.github.io/OrganizeDay/)
-Aplicativo completo de organização pessoal que gerencia tarefas, finanças, treinos, dieta e lista de compras. Todos os dados são armazenados localmente no dispositivo por até 12 meses, garantindo total privacidade.
+## Robótica
 
-**Tecnologias:** JavaScript, HTML5, CSS3, Local Storage API  
-**Recursos:** 
-- Gerenciamento completo de tarefas e prioridades
-- Controle de finanças pessoais
-- Planejamento de dieta e treinos
-- Lista de compras inteligente
-- Armazenamento local com total privacidade
+<a href="https://github.com/GahSouzaDev/D.I.N.O.-Droid-Interativo-de-Navegacao-e-Orientacao"><img src="assets/dino.webp" alt="O robô bípede D.I.N.O. visto de três ângulos" width="100%"></a>
 
-<div align="center">
-  <a href="https://gahsouzadev.github.io/OrganizeDay/" target="_blank">
-    <img src="organizeday.png" alt="OrganizeDay App" style="height: 300px; border: 2px solid #9B30FF; border-radius: 10px;"/>
-  </a>
-</div>
-<hr style="border: none; height: 5px; background-color: #9B30FF;"/>
+**D.I.N.O.**, um robô bípede montado e programado do zero ([código](https://github.com/GahSouzaDev/D.I.N.O.-Droid-Interativo-de-Navegacao-e-Orientacao)). Também publico [projetos de Arduino e ESP32](https://github.com/GahSouzaDev/Projetos-Robotica-Arduino-ESP-32) (carro segue linha, controle por Bluetooth e pela web) e o [Ardublock 3.0 em português](https://github.com/GahSouzaDev/Ardublock-3.0-Portugues-BR-). No YouTube mostro o [Controle Universal V-1.0](https://www.youtube.com/watch?v=mjb4387u1nM), a primeira peça de um kit de robótica educacional.
 
-### 4. [Asthor Barden - Plataforma Educacional](https://asthor-barden.github.io/AsthorBardenJogos/)
-Plataforma complementar ao Bloco+ com recursos interativos para alunos e professores do Ensino Fundamental. Jogos pedagógicos que transformam a educação com tecnologia e criatividade.
+## Trajetória
 
-**Tecnologias:** HTML5, CSS3, JavaScript, Realidade Aumentada  
-**Recursos:** 
-- Visualizador 3D e Realidade Aumentada
-- Jogos pedagógicos para diferentes idades
-- Braço Robótico controlado por movimentos
-- Simulador de Voo para aprendizado de ortografia
-- Recursos para professores e planos de aula
+- Primeiro contato com Arduino ainda no ensino fundamental, e depois muito estudo por conta própria.
+- Equipes de robótica no ensino médio.
+- Curso técnico de Eletrotécnica, que deu a base de hardware.
+- Hoje: Engenharia de Software e trabalho como desenvolvedor full stack em uma empresa de robótica educacional, usando materiais recicláveis para a tecnologia chegar às crianças.
+
+## Com o que eu trabalho
 
 <div align="center">
-  <a href="https://asthor-barden.github.io/AsthorBardenJogos/" target="_blank">
-    <img src="asthor.png" alt="Asthor Barden" style="height: 300px; border: 2px solid #9B30FF; border-radius: 10px;"/>
-  </a>
+
+![JavaScript](https://img.shields.io/badge/-JavaScript-c96802?style=for-the-badge&logo=javascript&logoColor=white) ![HTML](https://img.shields.io/badge/-HTML-c96802?style=for-the-badge&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/-CSS-c96802?style=for-the-badge&logo=css3&logoColor=white) ![Node.js](https://img.shields.io/badge/-Node.js-c96802?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Three.js](https://img.shields.io/badge/-Three.js-c96802?style=for-the-badge&logo=threedotjs&logoColor=white) ![React](https://img.shields.io/badge/-React-c96802?style=for-the-badge&logo=react&logoColor=white) ![SQLite](https://img.shields.io/badge/-SQLite-c96802?style=for-the-badge&logo=sqlite&logoColor=white) ![PHP](https://img.shields.io/badge/-PHP-c96802?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/-Python-c96802?style=for-the-badge&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/-C++-c96802?style=for-the-badge&logo=cplusplus&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-c96802?style=for-the-badge&logo=arduino&logoColor=white) ![Git](https://img.shields.io/badge/-Git-c96802?style=for-the-badge&logo=git&logoColor=white)
+
 </div>
-<hr style="border: none; height: 10px; background-color: #9B30FF;"/>
 
-<!-- Gráfico de atividades no GitHub -->
-[![Gráfico de atividades no GitHub de Gah Souza](https://github-readme-activity-graph.vercel.app/graph?username=GahSouzaDev&bg_color=000000&color=9B30FF&line=9B30FF&point=dda0dd&area=true&hide_border=true&lang=pt)](https://github.com/GahSouzaDev?tab=repositories)
+## Contato
 
-<!-- Botões de contato -->
 <div align="center">
-  <!-- Botão LinkedIn -->
-  <a href="https://www.linkedin.com/in/emerson-gabriel-souza-558841324/" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-%230A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <!-- Botão Instagram -->
-  <a href="https://www.instagram.com/gahsouzadev/" target="_blank">
-    <img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-  </a>
-  <!-- Botão Website -->
-  <a href="https://gahsouza.com.br/" target="_blank">
-    <img src="https://img.shields.io/badge/-Website-%230A66C2?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website"/>
-  </a>
-  <!-- Botão Email -->
-  <a href="mailto:gahsouzadev@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/-Email-%23D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-</div>
 
-<!-- Imagem de rodapé -->
-<a href="https://github.com/GahSouzaDev?tab=repositories"><img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=9B30FF&height=120&section=footer"/></a>
+[![Site](https://img.shields.io/badge/-gahsouza.com.br-1b120b?style=for-the-badge&logo=googlechrome&logoColor=white)](https://gahsouza.com.br)
+[![E-mail](https://img.shields.io/badge/-E--mail-c96802?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gahsouzadev@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/emerson-gabriel-souza-558841324/)
+[![YouTube](https://img.shields.io/badge/-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@GahSouzaDev)
+[![Instagram](https://img.shields.io/badge/-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/gahsouzadev/)
+
+</div>
